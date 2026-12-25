@@ -1,0 +1,13 @@
+# 游戏本体 / 运行时生成文件（不要提交）
+game/
+plugin/BepInEx/config/WukongTrainer/
+plugin/BepInEx/cache/
+plugin/BepInEx/LogOutput.log
+plugin/BepInEx/plugins/*.pdb
+
+# 编译产物
+bin/
+obj/
+*.user
+*.suo
+.vs/
