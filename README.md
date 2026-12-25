@@ -14,9 +14,9 @@
 
 ### 🏫 学校模拟器修改器
 
-《学校模拟器》搜打撤模组的 **Godot 脚本级修改器**（全功能版）。血量、武器伤害、突进、爽图、管理员模式、背包整理、画面/帧率、积分、窗口分辨率等全部集中在同一个 exe，不需要注册码或激活。
+《学校模拟器》搜打撤模组的 **Godot 脚本级修改器**（全功能版）。血量、武器伤害、突进、爽图、管理员模式、背包整理、画面/帧率、积分、窗口分辨率等全部集中在同一个 exe，不需要注册码或激活。Release 提供**含游戏本体的完整包**。
 
-[项目简介](我的游戏/学校模拟器修改器/README.md) · [下载 v1.3](https://github.com/Xxh91/Xxh-s-NAS/releases/tag/schoolsim-v1.3.0)
+[项目简介](我的游戏/学校模拟器修改器/README.md) · [下载完整版（含游戏本体）](https://github.com/Xxh91/Xxh-s-NAS/releases/download/schoolsim-v1.3.0/schoolsim-v1.3.0-full.zip) · [仅下载修改器](https://github.com/Xxh91/Xxh-s-NAS/releases/download/schoolsim-v1.3.0/schoolsim-trainer-v1.3.0.zip)
 
 ## 仓库结构
 
@@ -26,12 +26,12 @@ Xxh-s-NAS/
 └─ 我的游戏/
    ├─ README.md                      游戏修改器合集入口
    ├─ 黑神话像素版修改器/             修改器 exe、BepInEx 插件、源码
-   └─ 学校模拟器修改器/               全功能版 exe、源码、编译脚本
+   └─ 学校模拟器修改器/               全功能版 exe、源码、编译脚本（Release 另含完整游戏包）
 ```
 
 ## 说明
 
-- 本仓库**不包含任何游戏本体**，只提供修改器、插件、源码和说明。
+- 源码仓库本身不提交游戏本体；学校模拟器的完整包（含游戏本体）在 Release 中提供，黑神话修改器不含游戏本体。
 - 下载统一走 GitHub Releases；每个项目有自己的 Release 和简介。
 - 所有修改器仅供单人离线娱乐与学习交流，请勿用于商业用途或破坏他人游戏体验。
 - 游戏本体版权归各自原作者所有。
