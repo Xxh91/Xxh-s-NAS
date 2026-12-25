@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+
+    <!-- ================= 这个程序是「教师端」 =================
+         装在【老师的电脑】上（办公电脑 / 笔记本都行），负责：
+           · 自动发现局域网里的教室大屏（学生端）
+           · 一键远程锁定 / 解除锁定
+           · 编辑作息表并批量下发到全校大屏
+         它只发指令，自己不会锁屏，也不影响老师电脑的正常使用。
+         ======================================================== -->
+    <AssemblyName>教师端-老师电脑</AssemblyName>
+    <RootNamespace>TeacherConsole</RootNamespace>
+    <AssemblyTitle>教师端 · 教室大屏控制台</AssemblyTitle>
+    <Product>教师端：教室大屏远程控制台（装在老师电脑上）</Product>
+    <Description>装在老师电脑上，用来发现并远程锁定 / 解锁教室大屏（学生端）。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScreenGuard.Core\ScreenGuard.Core.csproj" />
+  </ItemGroup>
+
+</Project>

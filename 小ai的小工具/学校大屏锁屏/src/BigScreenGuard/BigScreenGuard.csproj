@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+
+    <!-- ================= 这个程序是「学生端」 =================
+         装在【教室大屏电脑】上（学生面前那台），负责：
+           · 到下课时间自动全屏锁屏
+           · 锁屏时屏蔽 Win+D / Alt+Tab / Alt+F4 等一切绕过手段
+           · 接受老师电脑上「教师端」的远程锁定 / 解锁指令
+         注意：它不会、也不能安装在老师的电脑上生效（只锁自己所在的这台机器）。
+         ======================================================== -->
+    <AssemblyName>学生端-教室大屏电脑</AssemblyName>
+    <RootNamespace>BigScreenGuard</RootNamespace>
+    <AssemblyTitle>学生端 · 教室大屏防误用保护</AssemblyTitle>
+    <Product>学生端：教室大屏防误用保护（装在教室大屏电脑上）</Product>
+    <Description>装在教室大屏电脑上，下课时自动锁屏并阻止学生用 Win+D 等快捷键退出锁定界面。</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ScreenGuard.Core\ScreenGuard.Core.csproj" />
+  </ItemGroup>
+
+  <!-- ============ ClassIsland 联动 ============
+       ClassIsland 是教室大屏常用的开源课表显示工具，它官方提供了 IPC 跨进程接口
+       （命名管道 ClassIsland.IPC.v2.Server），内置 onClass / onBreakingTime /
+       onAfterSchool 等事件，正好可以驱动「上课解锁、下课锁屏」。
+
+       这里刻意选 1.7.0.1 而不是最新的 2.1.1.1：
+         1.7.0.1   -> lib: net472, net8.0-windows   ✅ 与本项目 target 完全匹配
+         2.1.1.1   -> lib: net10.0, net472          ❌ 需要 .NET 10
+       而两版的管道名和事件 ID 字符串**完全相同**，所以用 1.7 的包能同时兼容
+       ClassIsland 1.x 和 2.x 的客户端。
+       ============================================ -->
+  <ItemGroup>
+    <PackageReference Include="ClassIsland.Shared.Ipc" Version="1.7.0.1" />
+  </ItemGroup>
+
+</Project>
