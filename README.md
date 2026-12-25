@@ -10,6 +10,12 @@
 
 ![修改器预览](wukong-pixel-trainer/preview.png)
 
+### 📦 下载
+
+[**⬇️ 下载 v1.0.0 发布包（修改器 + 插件，约 0.7 MB）**](https://github.com/Xxh91/Xxh-s-NAS/releases/latest)
+
+> 发布包**只包含修改器、BepInEx 插件和源码，不包含游戏本体**。游戏本体请自行准备解包版，或通过原作者「火山哥哥」的官方渠道获取。
+
 ### ✨ 功能
 
 | 分组 | 功能 |
@@ -26,7 +32,7 @@
 > **本仓库不包含游戏本体。** 修改器仅适用于可加载 BepInEx 插件的「解包版」游戏（Unity 2021.3 Mono x64）；桌面上的单文件自解压 `黑神话像素版1.0PC版.exe` 不会加载插件。
 
 1. 准备解包版游戏，把游戏文件夹命名为 `game`，确保里面有 `黑神话像素版.exe`。
-2. 下载本仓库，把 [`wukong-pixel-trainer/plugin/`](wukong-pixel-trainer/plugin) 里的所有内容复制到 `game\` 根目录。
+2. 下载发布包（或直接下载本仓库），把 `plugin\` 里的所有内容复制到 `game\` 根目录。
 3. 把 [`黑神话像素版 修改器.exe`](<wukong-pixel-trainer/黑神话像素版 修改器.exe>) 放到 `game\` 的**同级目录**。
 4. 双击修改器 exe，等待顶部状态由「等待游戏…」变成「已连接」，然后就可以点开关了。
 
