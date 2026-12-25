@@ -6,6 +6,8 @@
 
 > **仓库不包含游戏本体。** 需要自备可加载 BepInEx 插件的「解包版」游戏（Unity 2021.3 Mono x64 目录结构）；桌面上的单文件自解压 `黑神话像素版1.0PC版.exe` 不会加载插件。请支持原作者「火山哥哥」。
 
+[⬇️ 下载 v1.0.0 发布包](https://github.com/Xxh91/Xxh-s-NAS/releases/tag/v1.0.0)（只含修改器、插件和源码，不含游戏本体）
+
 ![界面预览](preview.png)
 
 ## 适配环境
@@ -100,7 +102,7 @@
 ## 仓库结构
 
 ```text
-wukong-pixel-trainer\
+黑神话像素版修改器\
 ├─ 黑神话像素版 修改器.exe        ← 双击这个
 ├─ preview.png                    界面预览
 ├─ plugin\                        复制到 game\ 根目录

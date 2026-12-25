@@ -1,0 +1,11 @@
+# 编译输出
+out/
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# 运行日志
+*.log
+修改器日志.txt
